@@ -81,7 +81,6 @@ CMakeLists.txt.user*
 *.exe
 
 # IDE
-.vscode/
 vcpkg-configuration.json
 vcpkg.json
 vcpkg_installed/
