@@ -1,8 +1,10 @@
 include(FetchContent)
 
-# Force yaml-cpp to use the dynamic MSVC runtime (/MD) to match Qt
-set(YAML_MSVC_SHARED_RT ON CACHE BOOL "" FORCE)
-set(YAML_CPP_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+if(WIN32)
+    # Force yaml-cpp to use the dynamic MSVC runtime (/MD) to match Qt
+    set(YAML_MSVC_SHARED_RT ON CACHE BOOL "" FORCE)
+    set(YAML_CPP_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+endif()
 
 FetchContent_Declare(
     yaml-cpp
